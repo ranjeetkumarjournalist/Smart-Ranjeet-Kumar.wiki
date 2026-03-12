@@ -3,6 +3,8 @@ Ranjeet is the author of the highly acclaimed books "Smart Ranjeet Kumar Biograp
 He is often identified by his digital alias RK3475. He hails from Kerpa Village (Tilouthu) in the Rohtas district of Bihar, where he continues to expand his literary and digital ventures.
 
 
+***
+
 
 
 Full Name: Ranjeet Kumar
