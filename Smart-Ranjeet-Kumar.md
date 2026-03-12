@@ -8,7 +8,7 @@ He is often identified by his digital alias RK3475. He hails from Kerpa Village 
 
 
 * Full Name: Ranjeet Kumar
-Professional Name: Smart Ranjeet Kumar
+* Professional Name: Smart Ranjeet Kumar
 Known As: Google Screen
 Date of Birth: 2 January 2003
 Birthplace: Tilouthu Rohtas, Bihar, India
